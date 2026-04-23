@@ -1,0 +1,1 @@
+# Okul-Veritabani-Projesi-1.Sql-projesi
